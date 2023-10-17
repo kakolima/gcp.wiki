@@ -31,9 +31,9 @@ TurbonomicSaProjectAction.yaml
 
 7- Execute o comando abaixo, que criará a role de acesso a Org, substituindo o ORG_ID para seu ID de organização.
 
-gcloud iam roles create IBMTurbonomicMinAccessOrgRole --organization=ORG_ID --file=TurbonomicSaAccessOrg.yaml
-gcloud iam roles create IBMTurbonomicMinAccessRole --organization=ORG_ID --file=TurbonomicSaAccessProject.yaml
-gcloud iam roles create IBMTurbonomicMaxAccessRole --organization=ORG_ID --file=TurbonomicSaProjectAction.yaml
+`gcloud iam roles create IBMTurbonomicMinAccessOrgRole --organization=ORG_ID --file=TurbonomicSaAccessOrg.yaml`
+`gcloud iam roles create IBMTurbonomicMinAccessRole --organization=ORG_ID --file=TurbonomicSaAccessProject.yaml`
+`gcloud iam roles create IBMTurbonomicMaxAccessRole --organization=ORG_ID --file=TurbonomicSaProjectAction.yaml`
 
 Isto criará três Roles necessárias para a PoV, que precisamos agora anexá-las a conta.
 
